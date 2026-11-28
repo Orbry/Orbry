@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Orbry
 - 👀 I’m interested in game dev
-- 🌱 I’m currently learning C# and Unity
+- 🌱 I’m currently learning C and Godot
 - 💞️ I’m looking to collaborate on game projects to get experience
 - 📫 How to reach:
   - Discord Orbry#6973
